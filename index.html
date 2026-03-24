@@ -24,6 +24,44 @@
                 <h1>Formulário de matrícula</h1>
                 <p>Preencha os dados abaixo para matricular seu filho na escola de educação infantil Estrelas do Amanhã.</p>
             </div>
+
+            <form action="" method="post" enctype="multipart/form-data">
+                <fieldset class="child-info">
+                    <legend>Informações da criança</legend>
+
+                    <div class="input-wrapper">
+                        <label for="fullname">Nome completo</label>
+                        <input id="fullname" name="fullname" type="text" placeholder="Qual o nome da criança">
+                    </div>
+
+                    <div class="input-wrapper">
+                        <label for="birth">Data de nascimento</label>
+                        <input id="birth" name="birth" type="date" placeholder="">
+                    </div>
+
+                    <div class="select-wrapper">
+                        <label for="gener">Sexo</label>
+                        <select name="gener" id="gener">
+                            <option value="famle">Feminino</option>
+                            <option value="Male">Masculino</option>
+                            <option value="na">Prefiro não responder</option>
+                        </select>
+                    </div>
+
+                    <div class="textarea-wrapper">
+                        <label for="medical-info">Informações médicas</label>
+                        <textarea name="medical-info" id="medical-info" cols="30" rows="10" placeholder="A criança possui alguma condição médica que a escola deve estar ciente? (Se sim, especifique)"></textarea>
+                    </div>
+
+                    <div class="dropearea-wrapper">
+                        <label for="birth-file">Certidão de nascimento</label>
+                        <input type="file" name="birth-file" id="birth-file">
+                        <img src="assets/icons/cloud-upload.svg" alt="">
+                        <p>Clique aqui para <br>
+                            selecionar arquivos</p>
+                    </div>
+                </fieldset>
+            </form>
         </main>
 
         <aside>
